@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio for Mac — 18 independent tools</title>
+<meta name="description" content="Find files, capture text and organize your menu bar. Pick the tools you want with Studio for Mac.">
+<style>
+:root{color-scheme:light dark;--bg:#f6f6f3;--fg:#17191c;--sub:#585c62;--layer:#fff;--tile:#eeefee;--blue:#195bc7;--rule:#dedfde}
+@media(prefers-color-scheme:dark){:root{--bg:#161719;--fg:#f2f3f5;--sub:#b7bac1;--layer:#222427;--tile:#303337;--blue:#95bbff;--rule:#393b40}}
+*{box-sizing:border-box}body{margin:0;color:var(--fg);background:var(--bg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main,nav,footer{width:min(1100px,90%);margin:auto}nav,footer,.line,.buttons{display:flex;align-items:center;gap:20px;flex-wrap:wrap}nav{padding:24px 0;border-bottom:1px solid var(--rule)}strong{font-weight:640}nav strong,.line strong{margin-right:auto}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:7%;padding:84px 0}h1{font-size:clamp(49px,6.4vw,84px);letter-spacing:-.061em;font-weight:680;line-height:1.02;margin:14px 0 24px}h2{font-size:32px;letter-spacing:-.035em;margin:0 0 12px}p,small,footer{color:var(--sub)}p{margin:0 0 20px}small{display:block;line-height:1.5;font-size:14px}.intro{font-size:19px;max-width:490px}.buttons{margin:28px 0 16px}.primary{background:#1459ce;color:white;border-radius:6px;padding:12px 18px;font-weight:600}.preview{padding:12% 7%;border-radius:20px;background:linear-gradient(145deg,#a6d7ff,#a2a4ee 52%,#695aba)}
+.panel{background:var(--layer);padding:18px;border-radius:12px;box-shadow:0 16px 40px #14113235}.line{gap:9px}.mark{display:inline-grid;grid-template-columns:repeat(2,7px);gap:2px;background:#282a31;padding:8px;border-radius:7px;vertical-align:middle;margin-right:6px}.mark i{width:7px;height:7px;background:white;border-radius:1.5px}.dots{font-size:13px;color:var(--sub)}.tray,.catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tray{margin-top:16px}.tray a{font-size:14px;background:var(--tile);color:var(--fg);font-weight:520;padding:7px 2px;text-align:center;border-radius:6px}.tray a:hover{color:var(--blue)}
+section{padding:48px 0;border-top:1px solid var(--rule)}.catalog{gap:14px}.tool{background:var(--layer);border-radius:12px;padding:20px}.tool strong{font-size:19px}.tool p{font-size:15px;margin:5px 0 0}.tool:target{outline:2px solid var(--blue)}.split{display:grid;grid-template-columns:1fr 1fr;gap:7%}footer{padding:24px 0 42px;border-top:1px solid var(--rule);font-size:14px}
+@media(max-width:800px){.hero,.split{grid-template-columns:1fr;gap:34px}.catalog{grid-template-columns:1fr 1fr}.hero{padding:45px 0}.preview{max-width:520px}.buttons,nav{gap:14px}nav{font-size:14px}}
+@media(max-width:490px){.catalog{grid-template-columns:1fr}.panel{padding:12px}.tray a{font-size:13px}.preview{padding:20px 12px}nav a:first-of-type{display:none}}
+</style>
+</head>
+<body>
+<nav><strong><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Studio</strong><a href="#tools">Tools</a><a href="#updates">Updates</a><a href="https://github.com/BCYAYAY14/studio-mac/releases">Releases ↗</a></nav>
+<main>
+<div class="hero">
+<div><small>Mac preview · v0.1.0</small><h1>One place for<br>18 Mac tools.</h1>
+<p class="intro">Capture text from a screenshot. Find the folder filling your drive. Clear your menu bar with a shortcut. Studio lets you install each tool separately.</p>
+<div class="buttons"><a class="primary" href="https://github.com/BCYAYAY14/studio-mac/releases/latest/download/StudioHub.zip">Download Studio ↓</a><a href="#tools">Explore the tools</a></div>
+<small>Apple silicon · macOS 15 or later · ZIP</small>
+<small>This preview isn’t notarized by Apple. macOS may block first launch.</small></div>
+<div class="preview"><div class="panel"><div class="line"><strong>Studio</strong><span class="dots">18 tools</span><span class="dots">⌃⌥⌘T</span></div><div class="tray" id="tray"></div></div></div>
+</div>
+<section id="tools"><h2>Pick your tools</h2><p>Open Studio to install a tool, pin it for quick access or turn it off.</p><div class="catalog" id="catalog"></div></section>
+<section class="split" id="updates"><div><h2>Getting started</h2><p>Unzip the download, move Studio to Applications and open it. Some tools need separate macOS permissions. Frame needs Screen Recording to capture your display.</p><p>In Tuck, press ⌃⌥⌘T to hide tool icons. Press it again to open the tray. Studio and Tuck stay available. macOS 27 manages other apps in its own menu bar overflow.</p></div>
+<div><h2>Signed updates</h2><p>Studio checks GitHub on launch and every six hours. It verifies the release signature and each download before installation. Running tools update after you quit them. Reopen Studio to use an installed Studio update.</p><p>Change automatic updates in Studio → Settings → Updates. No account is required.</p><a href="https://github.com/BCYAYAY14/studio-mac/releases/latest">Latest release and checksums ↗</a></div></section>
+</main>
+<footer>Studio for Mac <a href="https://github.com/BCYAYAY14/studio-mac">GitHub</a><a href="https://github.com/BCYAYAY14/studio-mac/issues">Report a bug</a></footer>
+<script>
+const tools=[
+['Tuck','Hide Studio icons and open a compact tray.'],['Aura','Run animated wallpapers and pause on battery.'],['Tone','Adjust the equalizer and switch audio outputs.'],['Clips','Search your local clipboard history.'],['Vitals','Watch CPU, memory and network activity.'],['Frame','Capture an area or copy text with offline OCR.'],['Lens','Find large files and folders on disk.'],['Notch','Run a timer or stage files at the top of the screen.'],['Keys','Play mechanical keyboard sounds as you type.'],['Shade','Dim background windows and time a focus session.'],['Tile','Arrange windows and undo a layout.'],['Shelf','Collect files, export a ZIP and remove image metadata.'],['Press','Resize images and convert between formats.'],['Relay','Inspect local listeners and network status.'],['Shift','Trim and convert video or audio.'],['Sweep','Review leftover files, caches and launch agents.'],['Select','Change text case, format JSON and clean links.'],['Charge','Track battery health and set charging reminders.']];
+for(const [name,description] of tools){
+ const a=document.createElement('a');a.href='#'+name;a.textContent=name;document.getElementById('tray').append(a);
+ const item=document.createElement('article');item.className='tool';item.id=name;
+ const heading=document.createElement('strong');heading.textContent=name;
+ const p=document.createElement('p');p.textContent=description;item.append(heading,p);document.getElementById('catalog').append(item);
+}
+</script>
+</body></html>
